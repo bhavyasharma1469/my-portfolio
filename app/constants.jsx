@@ -341,7 +341,7 @@ export const achievementsData = [
 export const contactLinks = [
 //   { text: 'GitHub', href: '#' },
   { text: 'LinkedIn', href: 'https://www.linkedin.com/in/bhavya-sharma2002/' },
-  { text: 'Resume', href: 'https://drive.google.com/file/d/1O_6H7AKV5R5gCFZCg2w6KOWEaM8NVKSo/view?usp=sharing' },
+  { text: 'Resume', href: 'https://drive.google.com/file/d/1oQ9IJia7tYLXMnfxy4emBs2bJVUTztaK/view?usp=sharing' },
 ];
 
 // --- Filter Options ---
